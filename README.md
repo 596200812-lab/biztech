@@ -1,0 +1,2 @@
+# biztech
+stupid website
